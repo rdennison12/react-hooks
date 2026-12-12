@@ -1,7 +1,7 @@
-
 import { useState } from "react";
 import Projects from "./Projects";
 import SocialProfiles from "./SocialProfiles";
+import profile from "../assets/profile.png"
 
 function App() {
     const [showMore, setShowMore] = useState(false);
@@ -9,14 +9,10 @@ function App() {
     return (
         <main className="App">
             <header className="App-header">
+                <img src={profile} alt="Profile" className='profile'/>
                 <h1>Hello!</h1>
                 <p>My name is Rick. I'm learning to create React applications.</p>
                 <p>I'm currently learning React and building a portfolio website.</p>
-                <p>We'll be creating the following apps:</p>
-                <ul>
-                    <li>Project 1: Music Master</li>
-                    <li>Project 2: Evens or Odds</li>
-                </ul>
             </header>
             <section className="App-intro" aria-labelledby="intro-heading">
                 <h3 id="intro-heading">My Biography</h3>
@@ -32,7 +28,7 @@ function App() {
                     aria-expanded={showMore}
                     onClick={() => setShowMore((previousShowMore) => !previousShowMore)}
                 >
-                    {showMore ? "Show less" : "Show more"}
+                    {showMore ? "Show less" : "Read more"}
                 </button>
             </section>
             <hr/>
